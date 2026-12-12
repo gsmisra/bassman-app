@@ -1,0 +1,2 @@
+# Test evidence — 2026-12-12
+Node 22.16.0: `npm test` passed 5/5 test groups: canonical A scale spellings; pitch-class spelling across keys/scales/chords; exhaustive supported standard string/fret mapping; octave paths across keys/scales; invalid bounds and low B frequency. `node --check src/app.js` and `node --check sw.js` passed. Browser smoke blocked at navigation (ISS-002); no UI, audio, storage or offline browser claims verified. Physical iPad not available. No production release acceptance.

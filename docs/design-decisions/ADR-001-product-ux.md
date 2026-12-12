@@ -1,0 +1,2 @@
+# ADR-001 — Product UX and distribution
+Status: approved 2026-12-12. Context: user needs iPad mini without App Store. Decision: bassman PWA; both Dark Walnut and Light Maple, hybrid sidebar/dashboard, landscape-first plus portrait, global tools. Alternatives: native app, single theme, bottom-only navigation. Consequences: initial HTTPS host, browser audio limitations, physical iPad testing. All 39 requested features retained; no scope removal without owner approval.

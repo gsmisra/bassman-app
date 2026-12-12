@@ -1,0 +1,2 @@
+# ADR-003 — Musical correctness and audio
+Status: approved baseline 2026-12-12. Decision: calculated fretboard, actual interval labels separate from sequence/fingers; rule-based offline solo generation, generated and imported audio, original content, MIDI export, recorder, A–B slow-down, ear training and memory quiz. Self-assessed accuracy initially. Alternative: LLM generation or fabricated automatic scores rejected. Consequences: canonical interval engine, explicit rhythm and octave, DSP and physical audio verification needed.

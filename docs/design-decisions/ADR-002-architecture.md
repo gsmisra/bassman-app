@@ -1,0 +1,2 @@
+# ADR-002 — Local-first modular monolith
+Status: approved baseline 2026-12-12. Decision: React/TS/Vite/Tailwind/Zustand/Dexie, IndexedDB, Workbox, Web Audio, SVG, Recharts, YIN, MediaRecorder, Vitest/RTL/Playwright, GitHub Actions. Alternatives: native app, microservices, backend-first. Consequences: shared domain engines, repository boundary, future optional sync, manual backups, no mandatory service or paid API.
