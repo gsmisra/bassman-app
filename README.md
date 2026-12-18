@@ -9,6 +9,9 @@ npm start
 ```
 Open http://localhost:8080 on the development machine. For iPad install, deploy the directory to an HTTPS static host (e.g. GitHub Pages), open the URL in Safari, Share > Add to Home Screen. Offline cache is provided but has not been browser-verified. Do not use as a sole gig reference until tested. Local records use localStorage in preview, not approved IndexedDB; export preview JSON before migrating (restore/migration not implemented).
 
+## Live preview deployment (ADR-005)
+The `develop` branch preview is deployed via GitHub Pages at **https://gsmisra.github.io/bassman-app/**. The repository was made public to allow this (see ADR-005); no secrets or unlicensed media are committed. To install on iPad: open that URL in Safari, tap Share, then "Add to Home Screen". This is the same unreviewed preview described above — install/offline/audio behaviour on a physical iPad has not yet been verified (ISS-002 tracks the still-open automated-browser-test blocker); report any issues found during manual iPad testing to docs/issues/.
+
 ## Implemented preview
 Hybrid navigation; walnut/maple; 4/5/6-string standard tuning fretboard, 12 keys, 14 scales, 10 chord qualities, note/degree labels, handedness, full/position view, next/previous and octave audio, label hiding, clickable fifths list (enharmonic C# for Db), basic 4/4 metronome; simple local practice/song/setup notes and JSON export. Solo/Technique modules visibly pending. No tuner, recorder, generator, MIDI, backing audio, full CRUD or IndexedDB yet. Custom tuning and full scale library remain pending. Audio, responsiveness, offline and iPad compatibility unverified.
 
